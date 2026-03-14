@@ -1,4 +1,14 @@
 # Ecommerce SQL Data Analysis Project
+## Project Screenshots
+
+### Database Tables
+![Database Tables](tables_structure.png)
+
+### Total Revenue Query
+![Query Result](query_result.png)
+
+### Join Query Result
+![Join Query](join_query.png)
 
 ## Project Overview
 
